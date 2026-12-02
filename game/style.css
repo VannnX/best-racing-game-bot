@@ -1,0 +1,31 @@
+/* Pasar Malam Grand Prix — page chrome only; the game draws everything on canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0a0618;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+#stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+#game {
+  max-width: 100vw;
+  max-height: 100vh;
+  width: auto;
+  height: auto;
+  display: block;
+  background: #120a2a;
+  box-shadow: 0 0 60px rgba(255, 46, 136, 0.25), 0 0 120px rgba(25, 194, 184, 0.15);
+}
+#fallback {
+  display: none;
+  color: #ffd166;
+  text-align: center;
+  padding: 2rem;
+}
